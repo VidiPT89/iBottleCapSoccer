@@ -46,6 +46,7 @@ enum Strings {
 
     static func surface(_ s: Surface, _ language: AppLanguage) -> String {
         switch s {
+        case .grass: return get(.surfaceGrass, language)
         case .schoolyard: return get(.surfaceSchoolyard, language)
         case .schoolDesk: return get(.surfaceSchoolDesk, language)
         case .cafeTable: return get(.surfaceCafeTable, language)
@@ -55,6 +56,7 @@ enum Strings {
 
     static func surfaceDetail(_ s: Surface, _ language: AppLanguage) -> String {
         switch s {
+        case .grass: return get(.surfaceGrassDetail, language)
         case .schoolyard: return get(.surfaceSchoolyardDetail, language)
         case .schoolDesk: return get(.surfaceSchoolDeskDetail, language)
         case .cafeTable: return get(.surfaceCafeTableDetail, language)

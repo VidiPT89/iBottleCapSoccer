@@ -66,10 +66,12 @@ enum L: String, CaseIterable, Sendable {
     case levelSubstitute
     case levelStarter
     case levelStar
+    case surfaceGrass
     case surfaceSchoolyard
     case surfaceSchoolDesk
     case surfaceCafeTable
     case surfaceKitchenTable
+    case surfaceGrassDetail
     case surfaceSchoolyardDetail
     case surfaceSchoolDeskDetail
     case surfaceCafeTableDetail
@@ -335,10 +337,12 @@ enum L: String, CaseIterable, Sendable {
         case .levelSubstitute: return ("Suplente", "Substitute")
         case .levelStarter: return ("Titular", "Starter")
         case .levelStar: return ("Craque", "Star")
+        case .surfaceGrass: return ("Relvado", "Grass Pitch")
         case .surfaceSchoolyard: return ("Chão do Recreio", "Schoolyard Floor")
         case .surfaceSchoolDesk: return ("Carteira da Escola", "School Desk")
         case .surfaceCafeTable: return ("Mesa do Café", "Café Table")
         case .surfaceKitchenTable: return ("Mesa da Cozinha", "Kitchen Table")
+        case .surfaceGrassDetail: return ("Relva cortada às riscas. Equilibrado, bom para começar", "Striped, freshly cut grass. Balanced, good to start on")
         case .surfaceSchoolyardDetail: return ("Cimento e giz. Atrito alto, jogadas curtas", "Concrete and chalk. High friction, short plays")
         case .surfaceSchoolDeskDetail: return ("Madeira riscada. Atrito médio", "Scratched wood. Medium friction")
         case .surfaceCafeTableDetail: return ("Mármore. As caricas deslizam", "Marble. Caps glide")

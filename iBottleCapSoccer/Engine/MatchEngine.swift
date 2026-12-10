@@ -4,7 +4,7 @@ struct MatchSettings: Codable, Hashable, Sendable {
     var format: MatchFormat = .goals(3)
     var homeFormation: Formation = .f122
     var awayFormation: Formation = .f122
-    var surface: Surface = .schoolyard
+    var surface: Surface = .grass
     var turnClock = true
     /// The old street rule: when your cap reaches the ball you flick again, up to three touches in a turn.
     var threeTouches = false

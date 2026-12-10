@@ -51,10 +51,59 @@ enum SurfaceArt {
 
     private static func paintFloor(_ surface: Surface, ctx: CGContext, rect: CGRect, layout: PitchLayout, rng: inout SeededRandom) {
         switch surface {
+        case .grass: grass(ctx, rect, layout, &rng)
         case .schoolyard: concrete(ctx, rect, layout, &rng)
         case .schoolDesk: wood(ctx, rect, layout, &rng)
         case .cafeTable: marble(ctx, rect, layout, &rng)
         case .kitchenTable: oilcloth(ctx, rect, layout, &rng)
+        }
+    }
+
+    /// A well-kept pitch: mowing stripes across the field, darker grass round it and a few tufts.
+    private static func grass(_ ctx: CGContext, _ rect: CGRect, _ layout: PitchLayout, _ rng: inout SeededRandom) {
+        ctx.setFillColor(Palette.uiHex(0x2E6B34).cgColor)
+        ctx.fill(rect)
+        // Stripes run the width of the pitch and carry on past the boards, as on a real ground.
+        let band = layout.length(Arena.halfLength * 2 / 12)
+        var y = layout.center.y - band * 6
+        while y > rect.minY { y -= band * 2 }
+        var light = false
+        while y < rect.maxY {
+            ctx.setFillColor(Palette.uiHex(light ? 0x3F8A44 : 0x34783A).cgColor)
+            ctx.fill(CGRect(x: rect.minX, y: y, width: rect.width, height: band))
+            y += band
+            light.toggle()
+        }
+        // Blades of grass: short strokes in lighter and darker greens.
+        let blades = Int(rect.width * rect.height / 14)
+        for _ in 0..<blades {
+            let x = rng.range(0, Double(rect.width)), by = rng.range(0, Double(rect.height))
+            let tall = rng.range(1.2, 3.2)
+            let lean = rng.range(-0.8, 0.8)
+            let lighter = rng.unit() < 0.5
+            ctx.setStrokeColor((lighter ? UIColor(red: 0.62, green: 0.85, blue: 0.45, alpha: CGFloat(rng.range(0.05, 0.16)))
+                                        : UIColor(red: 0.05, green: 0.2, blue: 0.06, alpha: CGFloat(rng.range(0.06, 0.18)))).cgColor)
+            ctx.setLineWidth(CGFloat(rng.range(0.5, 1.0)))
+            ctx.move(to: CGPoint(x: x, y: by))
+            ctx.addLine(to: CGPoint(x: x + lean, y: by + tall))
+            ctx.strokePath()
+        }
+        // The ground outside the boards is in shade.
+        let w = layout.length(Arena.halfWidth), l = layout.length(Arena.halfLength)
+        let field = CGRect(x: layout.center.x - w, y: layout.center.y - l, width: w * 2, height: l * 2)
+        ctx.saveGState()
+        ctx.addRect(rect)
+        ctx.addRect(field.insetBy(dx: -layout.length(1), dy: -layout.length(1)))
+        ctx.clip(using: .evenOdd)
+        ctx.setFillColor(UIColor(red: 0, green: 0.08, blue: 0.02, alpha: 0.28).cgColor)
+        ctx.fill(rect)
+        ctx.restoreGState()
+        // Soft light from above the centre spot.
+        if let g = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB),
+                              colors: [UIColor(red: 1, green: 1, blue: 0.85, alpha: 0.12).cgColor, UIColor(white: 1, alpha: 0).cgColor] as CFArray,
+                              locations: [0, 1]) {
+            ctx.drawRadialGradient(g, startCenter: layout.center, startRadius: 0, endCenter: layout.center,
+                                   endRadius: max(w, l) * 1.1, options: [])
         }
     }
 
@@ -224,7 +273,7 @@ enum SurfaceArt {
 
     private static func ink(for surface: Surface) -> Ink {
         switch surface {
-        case .schoolyard, .cafeTable: return .chalk
+        case .grass, .schoolyard, .cafeTable: return .chalk
         case .schoolDesk: return .pen
         case .kitchenTable: return .tape
         }
@@ -351,6 +400,7 @@ enum SurfaceArt {
         }
         let (top, edge): (UInt32, UInt32)
         switch surface {
+        case .grass: (top, edge) = (0xF4F1E8, 0x1F3A22)
         case .schoolyard: (top, edge) = (0xC9C4BA, 0x6E6A63)
         case .schoolDesk: (top, edge) = (0x7A4A24, 0x3E2410)
         case .cafeTable: (top, edge) = (0xD8B25A, 0x7A5A17)
