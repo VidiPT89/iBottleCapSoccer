@@ -1,0 +1,780 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06F094C0CD356175ECB44CF6 /* TrainingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C1CC23099DC0B2BE155446 /* TrainingEngine.swift */; };
+		09F23122DE3A90D3FA0669A2 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95D853680E4FAD27BDB28686 /* App.swift */; };
+		0EFEAB2E8158587AA0AD0E66 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E7B98E2E729774852C577E5 /* CollectionView.swift */; };
+		1E93D9018ACD4F8DB4BD08A7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8EC18B9FFD175BC81FD71E2C /* PrivacyInfo.xcprivacy */; };
+		1F21E6D63CBBF374F4AC55DC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893C90C2022C7209B33F4AED /* HomeView.swift */; };
+		2A13F3338785D03C468C02B5 /* Puzzles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589D699D812E0AE9F524DAC8 /* Puzzles.swift */; };
+		2E62DFF3988608AF6A1FFF4C /* StorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE6F989E7976F4BC2EA289F2 /* StorageTests.swift */; };
+		303BC70C465E10C9C61D953C /* MatchLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589F44ACC259B4B816EC6DCD /* MatchLaunch.swift */; };
+		3802E8E423818DEA46CB87DE /* CapNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBCF9768D90449105242BB7 /* CapNames.swift */; };
+		3CE8BF7CF34490A574FD43A2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F688E3A9030F9E0ACEB5575 /* Assets.xcassets */; };
+		3DAEA6BEA99B8A037EBBC7A0 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F919C534DAA0E91B60BA342 /* Catalog.swift */; };
+		3ED37B41FAA62D2443CDDDBB /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E15FD4EAF8BD7D870E83FF8 /* Palette.swift */; };
+		3EDBCAB75B69C9DFF73CFC16 /* SeasonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B112B2E03782B291D38599 /* SeasonTests.swift */; };
+		41B72B8FA89B47BA672A77E6 /* Synth.swift in Sources */ = {isa = PBXBuildFile; fileRef = F07BE66FD3B7D89946523231 /* Synth.swift */; };
+		4C6FFA62861D61DD81B63827 /* ClassicEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52480469AF6566D794B9D308 /* ClassicEngine.swift */; };
+		5417BB27CF603629AC0AEC46 /* FlickGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35AA3413173A2F159924202 /* FlickGame.swift */; };
+		5C50A483539C5CAA3526A12F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F658C4901250C2FF0B8221 /* RootView.swift */; };
+		5DABE03D585FA004D4E2741B /* DailyChallenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C5D546F69381A7C45B6CC2 /* DailyChallenge.swift */; };
+		5E97ADACF3D842DBD746BC7D /* PhysicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7629C1FDB3B9E70234C876B9 /* PhysicsTests.swift */; };
+		655849E47158F3B906C86DA9 /* League.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39AFC7460BF08080F7DB4992 /* League.swift */; };
+		6CF347AD99310C6224A571E4 /* PuzzleSolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6619991E21951A07F516CED /* PuzzleSolver.swift */; };
+		75CD9C010EB6BFF4FC0E9149 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5E9CCEF16B96C69219B9716 /* Language.swift */; };
+		763A84D7B29381DCFF45EBD0 /* SeededRandom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25D55DC00F4E722B9C554F08 /* SeededRandom.swift */; };
+		79AB78C13823D8249227F95F /* Physics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEB58A241AA70FD6F56E4CD /* Physics.swift */; };
+		7A8FA00F8A69418F095C8686 /* ModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B94053F9C6389783A91F9F /* ModesView.swift */; };
+		7ACE96C3AB3B9AA8838F0CE1 /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE12704112A539EB66484749 /* Progress.swift */; };
+		7D13911EA2DBA370CFEF57D8 /* Rival.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36E29F3083D3DDFDC2E36E7B /* Rival.swift */; };
+		822A4C4C657B6DBD34381D82 /* Vector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 625EA88E402DF0062E60FABA /* Vector.swift */; };
+		8DB2DE1CD9A2C1C68E412A14 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AD9E796EAFE98A48DF9EB4F /* Haptics.swift */; };
+		90FF5B9828393B21847BDE3B /* Cup.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5FAA266A9E988979100BA56 /* Cup.swift */; };
+		919EF2BC01309BF37F0E04AE /* LeagueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC1D0FA975C3AC29FC5B0A8 /* LeagueView.swift */; };
+		9665CAE5103D2DE2D7FD885A /* LiveBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A4FCEBBCC00366C1528B341 /* LiveBackground.swift */; };
+		9720EF369FCA2873368DCDC8 /* MatchScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 688B20CC456FF29B0CA46A08 /* MatchScene.swift */; };
+		9B72C1B84A7249D21CD245A9 /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180D90F73DE0B0D1FFCBD8CE /* LaunchTests.swift */; };
+		9E2045F7F7895FD2F2D41700 /* Surface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015F4B08785728768F6EC7E5 /* Surface.swift */; };
+		A235A25F0F31BFC0E4CB3F2B /* CapArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 994CF16608A3950FC4405D31 /* CapArt.swift */; };
+		AA074C990B102D9CA1410959 /* SaveData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333BD786EEEF01A07E577A3D /* SaveData.swift */; };
+		AAB086667C8C9E4A3328BDD7 /* CupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF17CF7E671C3576B414B2C3 /* CupView.swift */; };
+		ADE8F058FD5F5DF9155A9F57 /* Formation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44F1428C5CB975199FB67A9B /* Formation.swift */; };
+		AFA423C5A960A09F86168563 /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2DC82681C4B3435A1DE061 /* SummaryView.swift */; };
+		B40276D81DC7A30670B0B674 /* L.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DF7292A7E8CE1F96C6AF619 /* L.swift */; };
+		B6DD1EA042F748C8BAC86F9A /* PenaltyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A13321969E23251C99291E3 /* PenaltyEngine.swift */; };
+		C5A3B7387F1399B4B59EC6AF /* MatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B9B80B7B74FDBECB22583DD /* MatchTests.swift */; };
+		D007BB9DACA9184E21CD1B2B /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701F5F40C73C4D45F0D34C93 /* SplashView.swift */; };
+		D04481FC447D4ADD9F999F66 /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B150449EC6AB57905CEDD0 /* RecordsView.swift */; };
+		D767032DE50551EF6E0DAEB5 /* PuzzlesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91CB976557B4F2211E6AFFEA /* PuzzlesView.swift */; };
+		DA3CAF6D1E20BA1C4B91D561 /* iBottleCapSoccerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96A3E5062731142E13D9254A /* iBottleCapSoccerUITests.swift */; };
+		DE9BAEDE6FD4C383C34FD812 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0E92BC19B735062A8108D4 /* AppModel.swift */; };
+		E4F6F81809A8B740A82DB8BA /* SurfaceArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069B4B5E93CD223997B1C45B /* SurfaceArt.swift */; };
+		E69EFBA558BEE5B8B7794DDA /* MatchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 876A398F16B861048AFB012D /* MatchController.swift */; };
+		EBF73936EE75EA52EDB46276 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A09EA998F01D9E21998D068 /* Components.swift */; };
+		EEF34CAA423154783ECD0EA4 /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FEA1C06F4347DC0B7CBB0CF /* MatchView.swift */; };
+		EF0CFBAEFCB2A6C63582E419 /* ModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE2B89FE9D5C0FA32752C13 /* ModeTests.swift */; };
+		F1F628F1ACF812D83EB81FA2 /* MatchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE9DEFECE983D05CDE7342C /* MatchEngine.swift */; };
+		F673B849F4676A4D74CBCED1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C1D2D6534B8216888153B8 /* SettingsView.swift */; };
+		FAE97AD9026DEB52B411D983 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D508DB8C032A1FA4276FB28A /* SetupView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		746D2983B31A461B34F6EBA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 389D56C4D2613E64656BFDB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DFB99091B8988C186ACF940;
+			remoteInfo = iBottleCapSoccer;
+		};
+		E83F07FD80BB1B2787BA769A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 389D56C4D2613E64656BFDB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DFB99091B8988C186ACF940;
+			remoteInfo = iBottleCapSoccer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		015F4B08785728768F6EC7E5 /* Surface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Surface.swift; sourceTree = "<group>"; };
+		02C5D546F69381A7C45B6CC2 /* DailyChallenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyChallenge.swift; sourceTree = "<group>"; };
+		069B4B5E93CD223997B1C45B /* SurfaceArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfaceArt.swift; sourceTree = "<group>"; };
+		0A09EA998F01D9E21998D068 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		0BE9DEFECE983D05CDE7342C /* MatchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchEngine.swift; sourceTree = "<group>"; };
+		0FEA1C06F4347DC0B7CBB0CF /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		14C1D2D6534B8216888153B8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		180D90F73DE0B0D1FFCBD8CE /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		1E15FD4EAF8BD7D870E83FF8 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		25D55DC00F4E722B9C554F08 /* SeededRandom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededRandom.swift; sourceTree = "<group>"; };
+		2CBCF9768D90449105242BB7 /* CapNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapNames.swift; sourceTree = "<group>"; };
+		333BD786EEEF01A07E577A3D /* SaveData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveData.swift; sourceTree = "<group>"; };
+		36E29F3083D3DDFDC2E36E7B /* Rival.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rival.swift; sourceTree = "<group>"; };
+		39AFC7460BF08080F7DB4992 /* League.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = League.swift; sourceTree = "<group>"; };
+		3B9B80B7B74FDBECB22583DD /* MatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchTests.swift; sourceTree = "<group>"; };
+		3E7B98E2E729774852C577E5 /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		3F688E3A9030F9E0ACEB5575 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		44F1428C5CB975199FB67A9B /* Formation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formation.swift; sourceTree = "<group>"; };
+		52480469AF6566D794B9D308 /* ClassicEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicEngine.swift; sourceTree = "<group>"; };
+		589D699D812E0AE9F524DAC8 /* Puzzles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Puzzles.swift; sourceTree = "<group>"; };
+		589F44ACC259B4B816EC6DCD /* MatchLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchLaunch.swift; sourceTree = "<group>"; };
+		5A4FCEBBCC00366C1528B341 /* LiveBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveBackground.swift; sourceTree = "<group>"; };
+		5E0E92BC19B735062A8108D4 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		625EA88E402DF0062E60FABA /* Vector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vector.swift; sourceTree = "<group>"; };
+		63B112B2E03782B291D38599 /* SeasonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonTests.swift; sourceTree = "<group>"; };
+		688B20CC456FF29B0CA46A08 /* MatchScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchScene.swift; sourceTree = "<group>"; };
+		69F658C4901250C2FF0B8221 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		6F919C534DAA0E91B60BA342 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		701F5F40C73C4D45F0D34C93 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		73B150449EC6AB57905CEDD0 /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+		7629C1FDB3B9E70234C876B9 /* PhysicsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsTests.swift; sourceTree = "<group>"; };
+		776A18A9CC41775D3B11B81F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7A13321969E23251C99291E3 /* PenaltyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PenaltyEngine.swift; sourceTree = "<group>"; };
+		8013A6D0B459429AF91AB5ED /* iBottleCapSoccer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = iBottleCapSoccer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		876A398F16B861048AFB012D /* MatchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchController.swift; sourceTree = "<group>"; };
+		893C90C2022C7209B33F4AED /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		8AD9E796EAFE98A48DF9EB4F /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		8EC18B9FFD175BC81FD71E2C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		91CB976557B4F2211E6AFFEA /* PuzzlesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzlesView.swift; sourceTree = "<group>"; };
+		95D853680E4FAD27BDB28686 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		96A3E5062731142E13D9254A /* iBottleCapSoccerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iBottleCapSoccerUITests.swift; sourceTree = "<group>"; };
+		994CF16608A3950FC4405D31 /* CapArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapArt.swift; sourceTree = "<group>"; };
+		9CEB58A241AA70FD6F56E4CD /* Physics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Physics.swift; sourceTree = "<group>"; };
+		9DE2B89FE9D5C0FA32752C13 /* ModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeTests.swift; sourceTree = "<group>"; };
+		9DF7292A7E8CE1F96C6AF619 /* L.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L.swift; sourceTree = "<group>"; };
+		A35AA3413173A2F159924202 /* FlickGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlickGame.swift; sourceTree = "<group>"; };
+		AE6F989E7976F4BC2EA289F2 /* StorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageTests.swift; sourceTree = "<group>"; };
+		AF17CF7E671C3576B414B2C3 /* CupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CupView.swift; sourceTree = "<group>"; };
+		B212D48D60A969D0F9FEBCC5 /* iBottleCapSoccerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = iBottleCapSoccerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAC1D0FA975C3AC29FC5B0A8 /* LeagueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeagueView.swift; sourceTree = "<group>"; };
+		BD2DC82681C4B3435A1DE061 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		BE12704112A539EB66484749 /* Progress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Progress.swift; sourceTree = "<group>"; };
+		C0B94053F9C6389783A91F9F /* ModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModesView.swift; sourceTree = "<group>"; };
+		D508DB8C032A1FA4276FB28A /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		D5E9CCEF16B96C69219B9716 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
+		E5FAA266A9E988979100BA56 /* Cup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cup.swift; sourceTree = "<group>"; };
+		ED34A03871ADEEA87BDE77DD /* iBottleCapSoccerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = iBottleCapSoccerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F07BE66FD3B7D89946523231 /* Synth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Synth.swift; sourceTree = "<group>"; };
+		F6619991E21951A07F516CED /* PuzzleSolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleSolver.swift; sourceTree = "<group>"; };
+		F8C1CC23099DC0B2BE155446 /* TrainingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05495086B0E5A74F2099EBDA /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				BE12704112A539EB66484749 /* Progress.swift */,
+				333BD786EEEF01A07E577A3D /* SaveData.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		175035C46AA6A7C92EF209DA /* iBottleCapSoccerTests */ = {
+			isa = PBXGroup;
+			children = (
+				180D90F73DE0B0D1FFCBD8CE /* LaunchTests.swift */,
+				3B9B80B7B74FDBECB22583DD /* MatchTests.swift */,
+				9DE2B89FE9D5C0FA32752C13 /* ModeTests.swift */,
+				7629C1FDB3B9E70234C876B9 /* PhysicsTests.swift */,
+				F6619991E21951A07F516CED /* PuzzleSolver.swift */,
+				63B112B2E03782B291D38599 /* SeasonTests.swift */,
+				AE6F989E7976F4BC2EA289F2 /* StorageTests.swift */,
+			);
+			path = iBottleCapSoccerTests;
+			sourceTree = "<group>";
+		};
+		214347C4E6FC0A6B2B9D8C3E /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				3E7B98E2E729774852C577E5 /* CollectionView.swift */,
+				AF17CF7E671C3576B414B2C3 /* CupView.swift */,
+				893C90C2022C7209B33F4AED /* HomeView.swift */,
+				BAC1D0FA975C3AC29FC5B0A8 /* LeagueView.swift */,
+				5A4FCEBBCC00366C1528B341 /* LiveBackground.swift */,
+				C0B94053F9C6389783A91F9F /* ModesView.swift */,
+				91CB976557B4F2211E6AFFEA /* PuzzlesView.swift */,
+				73B150449EC6AB57905CEDD0 /* RecordsView.swift */,
+				69F658C4901250C2FF0B8221 /* RootView.swift */,
+				14C1D2D6534B8216888153B8 /* SettingsView.swift */,
+				D508DB8C032A1FA4276FB28A /* SetupView.swift */,
+				701F5F40C73C4D45F0D34C93 /* SplashView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		2BF6FBCCB785F580C18FCDCC /* iBottleCapSoccer */ = {
+			isa = PBXGroup;
+			children = (
+				95D853680E4FAD27BDB28686 /* App.swift */,
+				5E0E92BC19B735062A8108D4 /* AppModel.swift */,
+				3F688E3A9030F9E0ACEB5575 /* Assets.xcassets */,
+				776A18A9CC41775D3B11B81F /* Info.plist */,
+				8EC18B9FFD175BC81FD71E2C /* PrivacyInfo.xcprivacy */,
+				4C80336B947E98B59BC5482E /* Audio */,
+				B5C07F23E3B6567795921CCE /* Design */,
+				6DA810FB704BD19606658E52 /* Engine */,
+				8B38D39FB80A060876D4A968 /* Localization */,
+				9C3DC0943AD93D8CB06C0ECD /* Match */,
+				214347C4E6FC0A6B2B9D8C3E /* Screens */,
+				05495086B0E5A74F2099EBDA /* Storage */,
+			);
+			path = iBottleCapSoccer;
+			sourceTree = "<group>";
+		};
+		4C80336B947E98B59BC5482E /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				8AD9E796EAFE98A48DF9EB4F /* Haptics.swift */,
+				F07BE66FD3B7D89946523231 /* Synth.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		6DA810FB704BD19606658E52 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				6F919C534DAA0E91B60BA342 /* Catalog.swift */,
+				52480469AF6566D794B9D308 /* ClassicEngine.swift */,
+				E5FAA266A9E988979100BA56 /* Cup.swift */,
+				02C5D546F69381A7C45B6CC2 /* DailyChallenge.swift */,
+				A35AA3413173A2F159924202 /* FlickGame.swift */,
+				44F1428C5CB975199FB67A9B /* Formation.swift */,
+				39AFC7460BF08080F7DB4992 /* League.swift */,
+				0BE9DEFECE983D05CDE7342C /* MatchEngine.swift */,
+				7A13321969E23251C99291E3 /* PenaltyEngine.swift */,
+				9CEB58A241AA70FD6F56E4CD /* Physics.swift */,
+				589D699D812E0AE9F524DAC8 /* Puzzles.swift */,
+				36E29F3083D3DDFDC2E36E7B /* Rival.swift */,
+				25D55DC00F4E722B9C554F08 /* SeededRandom.swift */,
+				015F4B08785728768F6EC7E5 /* Surface.swift */,
+				F8C1CC23099DC0B2BE155446 /* TrainingEngine.swift */,
+				625EA88E402DF0062E60FABA /* Vector.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		84752C0E4757DEDD51F19F0F /* iBottleCapSoccerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				96A3E5062731142E13D9254A /* iBottleCapSoccerUITests.swift */,
+			);
+			path = iBottleCapSoccerUITests;
+			sourceTree = "<group>";
+		};
+		8B38D39FB80A060876D4A968 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				2CBCF9768D90449105242BB7 /* CapNames.swift */,
+				9DF7292A7E8CE1F96C6AF619 /* L.swift */,
+				D5E9CCEF16B96C69219B9716 /* Language.swift */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		9C3DC0943AD93D8CB06C0ECD /* Match */ = {
+			isa = PBXGroup;
+			children = (
+				876A398F16B861048AFB012D /* MatchController.swift */,
+				589F44ACC259B4B816EC6DCD /* MatchLaunch.swift */,
+				688B20CC456FF29B0CA46A08 /* MatchScene.swift */,
+				0FEA1C06F4347DC0B7CBB0CF /* MatchView.swift */,
+				BD2DC82681C4B3435A1DE061 /* SummaryView.swift */,
+			);
+			path = Match;
+			sourceTree = "<group>";
+		};
+		A82854456661E96A32CEB056 = {
+			isa = PBXGroup;
+			children = (
+				2BF6FBCCB785F580C18FCDCC /* iBottleCapSoccer */,
+				175035C46AA6A7C92EF209DA /* iBottleCapSoccerTests */,
+				84752C0E4757DEDD51F19F0F /* iBottleCapSoccerUITests */,
+				CF2984A62E7583C9D11683BB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5C07F23E3B6567795921CCE /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				994CF16608A3950FC4405D31 /* CapArt.swift */,
+				0A09EA998F01D9E21998D068 /* Components.swift */,
+				1E15FD4EAF8BD7D870E83FF8 /* Palette.swift */,
+				069B4B5E93CD223997B1C45B /* SurfaceArt.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		CF2984A62E7583C9D11683BB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8013A6D0B459429AF91AB5ED /* iBottleCapSoccer.app */,
+				ED34A03871ADEEA87BDE77DD /* iBottleCapSoccerTests.xctest */,
+				B212D48D60A969D0F9FEBCC5 /* iBottleCapSoccerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B1B4D331A89B9EDAFC5DE5E /* iBottleCapSoccerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78068C0CB3A3ADF7EF02EBD3 /* Build configuration list for PBXNativeTarget "iBottleCapSoccerTests" */;
+			buildPhases = (
+				1BD336C273F7505F33045414 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7994BB1860496579E6BB71D0 /* PBXTargetDependency */,
+			);
+			name = iBottleCapSoccerTests;
+			packageProductDependencies = (
+			);
+			productName = iBottleCapSoccerTests;
+			productReference = ED34A03871ADEEA87BDE77DD /* iBottleCapSoccerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7DFB99091B8988C186ACF940 /* iBottleCapSoccer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E11E102EE213B63D60C55A3F /* Build configuration list for PBXNativeTarget "iBottleCapSoccer" */;
+			buildPhases = (
+				2063BD975FB41E7747931D9B /* Sources */,
+				5A2DC46350B43F035F5280EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iBottleCapSoccer;
+			packageProductDependencies = (
+			);
+			productName = iBottleCapSoccer;
+			productReference = 8013A6D0B459429AF91AB5ED /* iBottleCapSoccer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D89FF54007D33A08D8E2852C /* iBottleCapSoccerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE08E05C164E691BBC44A9A9 /* Build configuration list for PBXNativeTarget "iBottleCapSoccerUITests" */;
+			buildPhases = (
+				C34A083C7FC87D6CAD413B22 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				37158D938EFA1BD1D88C3980 /* PBXTargetDependency */,
+			);
+			name = iBottleCapSoccerUITests;
+			packageProductDependencies = (
+			);
+			productName = iBottleCapSoccerUITests;
+			productReference = B212D48D60A969D0F9FEBCC5 /* iBottleCapSoccerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		389D56C4D2613E64656BFDB6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5B1B4D331A89B9EDAFC5DE5E = {
+						DevelopmentTeam = S769436W24;
+						ProvisioningStyle = Automatic;
+					};
+					7DFB99091B8988C186ACF940 = {
+						DevelopmentTeam = S769436W24;
+						ProvisioningStyle = Automatic;
+					};
+					D89FF54007D33A08D8E2852C = {
+						DevelopmentTeam = S769436W24;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 7DFB99091B8988C186ACF940;
+					};
+				};
+			};
+			buildConfigurationList = A2AEC3F9775E7C81DB3BCB0C /* Build configuration list for PBXProject "iBottleCapSoccer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A82854456661E96A32CEB056;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CF2984A62E7583C9D11683BB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7DFB99091B8988C186ACF940 /* iBottleCapSoccer */,
+				5B1B4D331A89B9EDAFC5DE5E /* iBottleCapSoccerTests */,
+				D89FF54007D33A08D8E2852C /* iBottleCapSoccerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A2DC46350B43F035F5280EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CE8BF7CF34490A574FD43A2 /* Assets.xcassets in Resources */,
+				1E93D9018ACD4F8DB4BD08A7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1BD336C273F7505F33045414 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B72C1B84A7249D21CD245A9 /* LaunchTests.swift in Sources */,
+				C5A3B7387F1399B4B59EC6AF /* MatchTests.swift in Sources */,
+				EF0CFBAEFCB2A6C63582E419 /* ModeTests.swift in Sources */,
+				5E97ADACF3D842DBD746BC7D /* PhysicsTests.swift in Sources */,
+				6CF347AD99310C6224A571E4 /* PuzzleSolver.swift in Sources */,
+				3EDBCAB75B69C9DFF73CFC16 /* SeasonTests.swift in Sources */,
+				2E62DFF3988608AF6A1FFF4C /* StorageTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2063BD975FB41E7747931D9B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09F23122DE3A90D3FA0669A2 /* App.swift in Sources */,
+				DE9BAEDE6FD4C383C34FD812 /* AppModel.swift in Sources */,
+				A235A25F0F31BFC0E4CB3F2B /* CapArt.swift in Sources */,
+				3802E8E423818DEA46CB87DE /* CapNames.swift in Sources */,
+				3DAEA6BEA99B8A037EBBC7A0 /* Catalog.swift in Sources */,
+				4C6FFA62861D61DD81B63827 /* ClassicEngine.swift in Sources */,
+				0EFEAB2E8158587AA0AD0E66 /* CollectionView.swift in Sources */,
+				EBF73936EE75EA52EDB46276 /* Components.swift in Sources */,
+				90FF5B9828393B21847BDE3B /* Cup.swift in Sources */,
+				AAB086667C8C9E4A3328BDD7 /* CupView.swift in Sources */,
+				5DABE03D585FA004D4E2741B /* DailyChallenge.swift in Sources */,
+				5417BB27CF603629AC0AEC46 /* FlickGame.swift in Sources */,
+				ADE8F058FD5F5DF9155A9F57 /* Formation.swift in Sources */,
+				8DB2DE1CD9A2C1C68E412A14 /* Haptics.swift in Sources */,
+				1F21E6D63CBBF374F4AC55DC /* HomeView.swift in Sources */,
+				B40276D81DC7A30670B0B674 /* L.swift in Sources */,
+				75CD9C010EB6BFF4FC0E9149 /* Language.swift in Sources */,
+				655849E47158F3B906C86DA9 /* League.swift in Sources */,
+				919EF2BC01309BF37F0E04AE /* LeagueView.swift in Sources */,
+				9665CAE5103D2DE2D7FD885A /* LiveBackground.swift in Sources */,
+				E69EFBA558BEE5B8B7794DDA /* MatchController.swift in Sources */,
+				F1F628F1ACF812D83EB81FA2 /* MatchEngine.swift in Sources */,
+				303BC70C465E10C9C61D953C /* MatchLaunch.swift in Sources */,
+				9720EF369FCA2873368DCDC8 /* MatchScene.swift in Sources */,
+				EEF34CAA423154783ECD0EA4 /* MatchView.swift in Sources */,
+				7A8FA00F8A69418F095C8686 /* ModesView.swift in Sources */,
+				3ED37B41FAA62D2443CDDDBB /* Palette.swift in Sources */,
+				B6DD1EA042F748C8BAC86F9A /* PenaltyEngine.swift in Sources */,
+				79AB78C13823D8249227F95F /* Physics.swift in Sources */,
+				7ACE96C3AB3B9AA8838F0CE1 /* Progress.swift in Sources */,
+				2A13F3338785D03C468C02B5 /* Puzzles.swift in Sources */,
+				D767032DE50551EF6E0DAEB5 /* PuzzlesView.swift in Sources */,
+				D04481FC447D4ADD9F999F66 /* RecordsView.swift in Sources */,
+				7D13911EA2DBA370CFEF57D8 /* Rival.swift in Sources */,
+				5C50A483539C5CAA3526A12F /* RootView.swift in Sources */,
+				AA074C990B102D9CA1410959 /* SaveData.swift in Sources */,
+				763A84D7B29381DCFF45EBD0 /* SeededRandom.swift in Sources */,
+				F673B849F4676A4D74CBCED1 /* SettingsView.swift in Sources */,
+				FAE97AD9026DEB52B411D983 /* SetupView.swift in Sources */,
+				D007BB9DACA9184E21CD1B2B /* SplashView.swift in Sources */,
+				AFA423C5A960A09F86168563 /* SummaryView.swift in Sources */,
+				9E2045F7F7895FD2F2D41700 /* Surface.swift in Sources */,
+				E4F6F81809A8B740A82DB8BA /* SurfaceArt.swift in Sources */,
+				41B72B8FA89B47BA672A77E6 /* Synth.swift in Sources */,
+				06F094C0CD356175ECB44CF6 /* TrainingEngine.swift in Sources */,
+				822A4C4C657B6DBD34381D82 /* Vector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C34A083C7FC87D6CAD413B22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA3CAF6D1E20BA1C4B91D561 /* iBottleCapSoccerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		37158D938EFA1BD1D88C3980 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DFB99091B8988C186ACF940 /* iBottleCapSoccer */;
+			targetProxy = E83F07FD80BB1B2787BA769A /* PBXContainerItemProxy */;
+		};
+		7994BB1860496579E6BB71D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DFB99091B8988C186ACF940 /* iBottleCapSoccer */;
+			targetProxy = 746D2983B31A461B34F6EBA2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04B73FB0D62CEEFC427E8337 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iBottleCapSoccer.app/iBottleCapSoccer";
+			};
+			name = Release;
+		};
+		438838C7E0A29D86BA508296 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iBottleCapSoccer.app/iBottleCapSoccer";
+			};
+			name = Debug;
+		};
+		4697B17051B4A238C1C2724B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iBottleCapSoccer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		68F674B0464FD3B9A3839BF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = S769436W24;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		72D213C2ADDA26D89A0B04AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iBottleCapSoccer;
+			};
+			name = Debug;
+		};
+		96CB95357796F8FCD2FB47B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iBottleCapSoccer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F36C5BF827C8DBDE48EF4BFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = S769436W24;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FE0ABF60C4415799FA8E83DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ividi.iBottleCapSoccer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iBottleCapSoccer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		78068C0CB3A3ADF7EF02EBD3 /* Build configuration list for PBXNativeTarget "iBottleCapSoccerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				438838C7E0A29D86BA508296 /* Debug */,
+				04B73FB0D62CEEFC427E8337 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A2AEC3F9775E7C81DB3BCB0C /* Build configuration list for PBXProject "iBottleCapSoccer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F36C5BF827C8DBDE48EF4BFA /* Debug */,
+				68F674B0464FD3B9A3839BF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE08E05C164E691BBC44A9A9 /* Build configuration list for PBXNativeTarget "iBottleCapSoccerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72D213C2ADDA26D89A0B04AA /* Debug */,
+				FE0ABF60C4415799FA8E83DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E11E102EE213B63D60C55A3F /* Build configuration list for PBXNativeTarget "iBottleCapSoccer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4697B17051B4A238C1C2724B /* Debug */,
+				96CB95357796F8FCD2FB47B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 389D56C4D2613E64656BFDB6 /* Project object */;
+}

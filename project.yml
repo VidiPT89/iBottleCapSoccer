@@ -1,0 +1,72 @@
+name: iBottleCapSoccer
+options:
+  bundleIdPrefix: dev.ividi
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: S769436W24
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  iBottleCapSoccer:
+    type: application
+    platform: iOS
+    sources:
+      - path: iBottleCapSoccer
+    info:
+      path: iBottleCapSoccer/Info.plist
+      properties:
+        CFBundleDisplayName: iBottleCapSoccer
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.sports-games
+        ITSAppUsesNonExemptEncryption: false
+        CADisableMinimumFrameDurationOnPhone: true
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+    scheme:
+      testTargets:
+        - iBottleCapSoccerTests
+        - iBottleCapSoccerUITests
+  iBottleCapSoccerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: iBottleCapSoccerTests
+    dependencies:
+      - target: iBottleCapSoccer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer.tests
+        GENERATE_INFOPLIST_FILE: YES
+  iBottleCapSoccerUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: iBottleCapSoccerUITests
+    dependencies:
+      - target: iBottleCapSoccer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: iBottleCapSoccer
