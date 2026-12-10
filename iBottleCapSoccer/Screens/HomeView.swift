@@ -59,7 +59,8 @@ struct HomeView: View {
 
     private var header: some View {
         HStack(spacing: 14) {
-            CapView(design: app.playerCap, size: 54)
+            AppLogo(size: 64)
+                .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(app.t(.appName))
                     .font(.rounded(.largeTitle))
@@ -106,7 +107,7 @@ struct HomeView: View {
                   tint: GameMode.league.tint) {
                 nav.path.append(.league)
             },
-            .init(id: "daily", title: app.t(.daily), detail: "\(streakLine) · \(dailyLine)", icon: "calendar", tint: Palette.grass,
+            .init(id: "daily", title: app.t(.daily), detail: streak > 0 ? "\(streakLine) · \(dailyLine)" : dailyLine, icon: "calendar", tint: Palette.grass,
                   badge: streak > 0 ? "\(streak)" : nil) {
                 let launch = MatchLaunch.make(mode: .daily, app: app)
                 nav.go(.match(launch), rulesFor: .daily, app: app)

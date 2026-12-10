@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The short opening: a cap flicks the ball into a chalk goal, the name is chalked in and the
+/// The short opening: a cap flicks the ball into a chalk goal, the logo jumps in and the
 /// credits appear. It leaves on its own after about three seconds, or on a tap.
 struct SplashView: View {
     @Environment(AppModel.self) private var app
@@ -54,19 +54,11 @@ struct SplashView: View {
                     }
                     .frame(width: stageWidth, height: 110)
 
-                    Text("iBottleCapSoccer")
-                        .font(.system(size: min(44, w / 11), weight: .heavy, design: .rounded))
-                        .lineLimit(1)
-                        .fixedSize()
-                        .foregroundStyle(Color.white)
-                        .overlay(ChalkGrain().blendMode(.destinationOut))
-                        .compositingGroup()
-                        .mask(alignment: .leading) {
-                            GeometryReader { g in
-                                Rectangle().frame(width: g.size.width * title)
-                            }
-                        }
-                        .shadow(color: .white.opacity(0.25), radius: 6)
+                    AppLogo(size: min(w * 0.62, 300, geo.size.height * 0.36))
+                        .scaleEffect(reduceMotion ? 1 : 0.55 + 0.45 * title)
+                        .rotationEffect(.degrees(reduceMotion ? 0 : Double(1 - title) * -8))
+                        .opacity(Double(title))
+                        .shadow(color: Color(red: 0.98, green: 0.6, blue: 0.2).opacity(0.35 * Double(title)), radius: 30)
                         .accessibilityAddTraits(.isHeader)
                     Spacer()
                     VStack(spacing: 6) {
@@ -137,7 +129,7 @@ struct SplashView: View {
         app.audio.play(.clinkMid, gain: 0.7)
         withAnimation(.easeOut(duration: 0.18)) { spark = true }
         withAnimation(.spring(response: 0.18, dampingFraction: 0.25)) { netShake = true }
-        withAnimation(.easeInOut(duration: 0.8)) { title = 1 }
+        withAnimation(.spring(response: 0.55, dampingFraction: 0.62)) { title = 1 }
         await pause(0.2)
         withAnimation(.easeIn(duration: 0.35)) { spark = false }
         netShake = false
@@ -160,20 +152,5 @@ private struct ChalkGoal: Shape {
         p.addLine(to: CGPoint(x: rect.maxX - 1, y: rect.maxY))
         p.addLine(to: CGPoint(x: rect.minX + 1, y: rect.maxY - 1))
         return p
-    }
-}
-
-/// Speckles that eat into the title so it reads as chalk.
-private struct ChalkGrain: View {
-    var body: some View {
-        Canvas { ctx, size in
-            var rng = SeededRandom(seed: 7)
-            for _ in 0..<Int(size.width * size.height / 26) {
-                let x = rng.range(0, Double(size.width)), y = rng.range(0, Double(size.height))
-                let d = rng.range(0.6, 1.8)
-                ctx.fill(Path(ellipseIn: CGRect(x: x, y: y, width: d, height: d)), with: .color(.black.opacity(rng.range(0.3, 0.9))))
-            }
-        }
-        .allowsHitTesting(false)
     }
 }

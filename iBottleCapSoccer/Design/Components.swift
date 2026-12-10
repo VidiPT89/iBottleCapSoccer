@@ -224,3 +224,25 @@ struct FormationThumbnail: View {
         .accessibilityHidden(true)
     }
 }
+
+/// The app's logo, shaped like its icon.
+struct AppLogo: View {
+    var size: CGFloat
+
+    var body: some View {
+        Image("Logo")
+            .resizable()
+            .interpolation(.high)
+            .scaledToFill()
+            .frame(width: size, height: size)
+            .clipShape(RoundedRectangle(cornerRadius: size * 0.225, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: size * 0.225, style: .continuous)
+                    .strokeBorder(.white.opacity(0.18), lineWidth: max(1, size / 120))
+            )
+            .shadow(color: .black.opacity(0.3), radius: size / 14, y: size / 30)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("iBottleCapSoccer")
+            .accessibilityAddTraits(.isImage)
+    }
+}

@@ -98,10 +98,8 @@ struct SettingsView: View {
                     Text(version).foregroundStyle(Palette.muted)
                 }
                 VStack(alignment: .leading, spacing: 10) {
-                    HStack(spacing: 10) {
-                        Image(uiImage: CapImages.cap(Catalog.cap("star") ?? app.playerCap, size: 80))
-                            .resizable()
-                            .frame(width: 40, height: 40)
+                    HStack(spacing: 12) {
+                        AppLogo(size: 56)
                             .accessibilityHidden(true)
                         VStack(alignment: .leading, spacing: 2) {
                             Text(app.t(.appName)).font(.rounded(.headline))
