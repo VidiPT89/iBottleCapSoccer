@@ -8,26 +8,26 @@
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="230" alt="Home screen">
-  <img src="docs/screenshots/match.png" width="230" alt="A match on the schoolyard floor">
+  <img src="docs/screenshots/match.png" width="230" alt="A match on the grass pitch, aiming at the ball">
   <img src="docs/screenshots/collection.png" width="230" alt="Cap collection">
 </p>
 
 ## ✨ Features
 
-- ✅ Turn-based football with five caps a side: touch a cap, pull back and release, with a rubber band that thickens with power and a short aim line
+- ✅ Turn-based football with five caps a side: touch a cap, pull back and release, with a rubber band that thickens with power and an aim guide that traces the cap's path to the first touch and shows where the ball will go
 - ✅ Nine ways to play: **Quick Match**, **Two Players** on one device, **Neighbourhood Cup**, **Neighbourhood League**, **Penalties**, **Classic (3 caps)**, **Challenges**, **Challenge of the Day** and **Training**
-- ✅ The old street rule of three touches: when your cap reaches the ball you flick again, up to three times. It can be switched off before a match
+- ✅ One flick each, turn about. The old street rule of three touches is an option before a match: when your cap reaches the ball you flick again, up to three times
 - ✅ Classic mode plays the oldest rule of all: three caps, and every flick has to pass between the other two before the last one goes in
 - ✅ Play to goals or against the clock, with a golden goal and penalties to settle a draw
 - ✅ Three formations and a rival that flicks by the same rules and the same physics, in three levels: Substitute, Starter and Star
-- ✅ Four surfaces, each with its own look, sound and slide: Schoolyard Floor, School Desk, Café Table and Kitchen Table
+- ✅ Five surfaces, each with its own look and slide: a striped Grass Pitch, Schoolyard Floor, School Desk, Café Table and Kitchen Table
 - ✅ Neighbourhood League: the eight teams meet twice each over fourteen rounds, with a live table, 3 points for a win and 1 for a draw
 - ✅ Twelve hand-made Challenges, each proven solvable in one flick by the tests, with up to three stars and one opening the next
 - ✅ Challenge of the Day: one seeded situation per calendar day, the same on every device, with a streak of days
 - ✅ A match left half way is saved after every turn and waits on the home screen as **Continue match**
 - ✅ Twenty-four caps to collect and eight neighbourhood teams, all invented and drawn in code; they are cosmetic and never change the flick
 - ✅ Slow motion, a shaking net, confetti and a replay on every goal
-- ✅ A short opening presentation, then straight into the home screen
+- ✅ A short opening presentation with the logo, then straight into the home screen
 - ✅ Language in Settings: Português (PT-PT) and English, independent of the system language
 - ✅ Dark mode, Light mode and System mode, in Settings
 - ✅ Colour identity taken from [ividi.dev](https://ividi.dev/): burnt orange, amber and near-black
@@ -83,7 +83,7 @@ From home, pick a surface, then tap **Play** or choose a mode. Read the rules ca
 
 On your turn, touch one of your caps, pull back and release. The cap goes the opposite way, as hard as you pulled. The turn ends when everything stops, and the ball crossing the line between the posts is a goal, whoever touched it last. After a goal both teams go back to their formation and the side that conceded kicks off.
 
-With **three touches** on, reaching the ball with your cap gives you another flick, up to three in a turn.
+Each side plays one flick per turn. With **three touches** switched on, reaching the ball with your cap gives you another flick, up to three in a turn.
 
 In **Classic (3 caps)** there is no ball: each flick has to send a cap between the other two without touching them, and the last one has to end in the goal. In **Penalties**, drag your keeper into place before the rival shoots. **Challenge of the Day** is one seeded situation for the calendar day. **Neighbourhood Cup** is an eight-team knockout that keeps your place between sessions. **Neighbourhood League** is a fourteen-round season: you play one match a round, the other results come in, and the table updates. **Challenges** are twelve fixed situations: score in three flicks at most, and earn three stars for doing it in one.
 
@@ -99,9 +99,9 @@ The engine, rules, rival, storage and text catalogue are tested on macOS, withou
 ./scripts/test.sh
 ```
 
-The checks cover the flick, collisions with caps, boards and posts, goals and own goals, the end of a turn, kick-offs, both match formats, the golden goal, penalties, the three-touch rule, the Classic rules, the rival at each level, determinism, the daily challenge for a given date, a one-flick solution for every fixed challenge, the league fixtures and table, saving and resuming a match, cap unlocks, cup progress, old saves, and that every user-facing string exists in both languages.
+The checks cover the flick, collisions with caps, boards and posts, goals and own goals, the end of a turn, kick-offs, both match formats, the golden goal, penalties, the three-touch rule, the aim guide's prediction, the Classic rules, the rival at each level, determinism, the daily challenge for a given date, a one-flick solution for every fixed challenge, the league fixtures and table, saving and resuming a match, cap unlocks, cup progress, old saves, and that every user-facing string exists in both languages.
 
-In Xcode, `⌘U` runs those same tests, checks on the app model (cup and league keep their team, VoiceOver aim, a restart discarding a pending result), and interface tests on the simulator: the opening presentation, starting, pausing and leaving a match, a real pull and release on the pitch, switching language and appearance, the collection and records on a fresh install, leaving a match and continuing it from home, a league season, the challenges opening one after another, the three-touch switch, and landscape on iPad.
+In Xcode, `⌘U` runs those same tests, checks on the app model (cup and league keep their team, VoiceOver aim, a restart discarding a pending result), and interface tests on the simulator: the opening presentation, starting, pausing and leaving a match, a real pull and release on the pitch, switching language and appearance, the collection and records on a fresh install, leaving a match and continuing it from home, a league season, the challenges opening one after another, one flick each with three touches as an option, and landscape on iPad.
 
 ## 🔒 Privacy
 
