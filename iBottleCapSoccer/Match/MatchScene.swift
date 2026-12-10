@@ -26,6 +26,9 @@ final class MatchScene: SKScene, MatchEffects {
     private let band = SKShapeNode()
     private let gateLine = SKShapeNode()
     private var aimDots: [SKShapeNode] = []
+    private let trajectory = SKShapeNode()
+    private let contactGhost = SKShapeNode()
+    private let struckLine = SKShapeNode()
     private let keeperHint = SKLabelNode()
     private var lastTime: TimeInterval = 0
     private var lastRendered: [String: CGPoint] = [:]
@@ -82,6 +85,15 @@ final class MatchScene: SKScene, MatchEffects {
                 aimLayer.addChild(dot)
                 aimDots.append(dot)
             }
+            for node in [trajectory, struckLine] {
+                node.lineCap = .round
+                node.isHidden = true
+                node.zPosition = -0.5
+                aimLayer.addChild(node)
+            }
+            contactGhost.isHidden = true
+            contactGhost.zPosition = -0.5
+            aimLayer.addChild(contactGhost)
             keeperHint.text = "◀  ▶"
             keeperHint.fontName = "AvenirNext-Heavy"
             keeperHint.fontColor = .white
@@ -278,6 +290,7 @@ final class MatchScene: SKScene, MatchEffects {
             band.isHidden = true
             gateLine.isHidden = true
             aimDots.forEach { $0.isHidden = true }
+            hideGuide()
             return
         }
         let origin = layout.point(disc.pos)
@@ -293,7 +306,12 @@ final class MatchScene: SKScene, MatchEffects {
         let dir = CGVector(dx: origin.x - end.x, dy: origin.y - end.y)
         let dlen = max(1, hypot(dir.dx, dir.dy))
         let unit = CGVector(dx: dir.dx / dlen, dy: dir.dy / dlen)
-        let showDots = showsAimLine || controller.pullPreview != nil
+        // A person aiming with the guide on sees where the flick will go; the rival only shows a short line.
+        let guide = pull != nil && showsAimLine
+            ? controller.prediction(for: capID, direction: Vec2(Double(unit.dx), Double(unit.dy)), power: power)
+            : nil
+        if let guide { renderGuide(guide, power: power) } else { hideGuide() }
+        let showDots = guide == nil && (showsAimLine || controller.pullPreview != nil)
         let reach = layout.length(Disc.capRadius) + CGFloat(power) * layout.length(16)
         for (i, dot) in aimDots.enumerated() {
             let t = CGFloat(i + 1) / CGFloat(aimDots.count)
@@ -312,6 +330,55 @@ final class MatchScene: SKScene, MatchEffects {
         } else {
             gateLine.isHidden = true
         }
+    }
+
+    private func renderGuide(_ g: FlickPrediction, power: Double) {
+        let color = MatchScene.powerColor(power)
+        let path = CGMutablePath()
+        if let first = g.capPath.first {
+            path.move(to: layout.point(first))
+            for p in g.capPath.dropFirst() { path.addLine(to: layout.point(p)) }
+        }
+        let dash = max(3, layout.length(0.9))
+        trajectory.path = path.copy(dashingWithPhase: 0, lengths: [dash, dash * 0.8])
+        trajectory.strokeColor = color.withAlphaComponent(0.8)
+        trajectory.lineWidth = max(1.5, layout.length(0.35))
+        trajectory.isHidden = g.capPath.count < 2
+        if let contact = g.contact {
+            let r = layout.length(Disc.capRadius)
+            contactGhost.path = CGPath(ellipseIn: CGRect(x: -r, y: -r, width: r * 2, height: r * 2), transform: nil)
+            contactGhost.position = layout.point(contact)
+            contactGhost.strokeColor = UIColor(white: 1, alpha: 0.7)
+            contactGhost.fillColor = UIColor(white: 1, alpha: 0.12)
+            contactGhost.lineWidth = max(1, layout.length(0.25))
+            contactGhost.isHidden = false
+        } else {
+            contactGhost.isHidden = true
+        }
+        if g.struckPath.count >= 2 {
+            let sp = CGMutablePath()
+            sp.move(to: layout.point(g.struckPath[0]))
+            for p in g.struckPath.dropFirst() { sp.addLine(to: layout.point(p)) }
+            // An arrowhead shows which way the piece that was hit goes.
+            let a = layout.point(g.struckPath[g.struckPath.count - 2]), b = layout.point(g.struckPath[g.struckPath.count - 1])
+            let ang = atan2(b.y - a.y, b.x - a.x), head = max(5, layout.length(1.3))
+            sp.move(to: CGPoint(x: b.x - head * cos(ang - 0.5), y: b.y - head * sin(ang - 0.5)))
+            sp.addLine(to: b)
+            sp.addLine(to: CGPoint(x: b.x - head * cos(ang + 0.5), y: b.y - head * sin(ang + 0.5)))
+            struckLine.path = sp
+            struckLine.strokeColor = UIColor(white: 1, alpha: 0.75)
+            struckLine.lineWidth = max(1.5, layout.length(0.3))
+            struckLine.lineJoin = .round
+            struckLine.isHidden = false
+        } else {
+            struckLine.isHidden = true
+        }
+    }
+
+    private func hideGuide() {
+        trajectory.isHidden = true
+        contactGhost.isHidden = true
+        struckLine.isHidden = true
     }
 
     private func renderKeeperHint(_ frames: [DiscFrame]) {

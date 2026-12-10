@@ -256,6 +256,26 @@ final class MatchController {
         replayFrame = nil
     }
 
+    // MARK: Aim guide
+
+    @ObservationIgnored private var predictionKey: (id: Int, angle: Int, power: Int)?
+    @ObservationIgnored private var predictionPieces: [Vec2] = []
+    @ObservationIgnored private var predictionCache: FlickPrediction?
+
+    /// The path a flick would take, for the aim guide. Rounded so it is only worked out again
+    /// when the aim really moves.
+    func prediction(for id: Int, direction: Vec2, power: Double) -> FlickPrediction? {
+        guard canPlayerFlick(id), power > 0.02 else { return nil }
+        let key = (id: id, angle: Int((direction.angle * 180 / .pi * 2).rounded()), power: Int((power * 60).rounded()))
+        let pieces = world.discs.map(\.pos)
+        if let k = predictionKey, k == key, pieces == predictionPieces { return predictionCache }
+        predictionKey = key
+        predictionPieces = pieces
+        predictionCache = world.predict(id, direction: .fromAngle(Double(key.angle) / 2 * .pi / 180),
+                                        power: Double(key.power) / 60)
+        return predictionCache
+    }
+
     // MARK: Accessibility aiming
 
     func aim(for id: Int) -> (angle: Double, power: Double) {
@@ -354,6 +374,7 @@ final class MatchController {
             state = .training(g)
         }
         guard ok else { return }
+        predictionKey = nil
         flickCount += 1
         app.audio.play(.flick, gain: Float(0.4 + power * 0.6))
         replayAvailable = false
