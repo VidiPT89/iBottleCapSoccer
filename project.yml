@@ -9,7 +9,7 @@ settings:
     SWIFT_VERSION: "5.0"
     DEVELOPMENT_TEAM: S769436W24
     CODE_SIGN_STYLE: Automatic
-    MARKETING_VERSION: "1.0"
+    MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
   iBottleCapSoccer:
@@ -39,7 +39,7 @@ targets:
           - UIInterfaceOrientationLandscapeRight
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.ibottlecapsoccer.app
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         TARGETED_DEVICE_FAMILY: "1,2"
@@ -56,7 +56,7 @@ targets:
       - target: iBottleCapSoccer
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer.tests
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.ibottlecapsoccer.app.tests
         GENERATE_INFOPLIST_FILE: YES
   iBottleCapSoccerUITests:
     type: bundle.ui-testing
@@ -67,6 +67,6 @@ targets:
       - target: iBottleCapSoccer
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iBottleCapSoccer.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.ibottlecapsoccer.app.uitests
         GENERATE_INFOPLIST_FILE: YES
         TEST_TARGET_NAME: iBottleCapSoccer

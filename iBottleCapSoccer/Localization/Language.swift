@@ -27,6 +27,7 @@ enum Credits {
     static let developer = "Developed by David Arsénio Martins"
     static let website = "https://ividi.dev/"
     static let github = "https://github.com/VidiPT89/"
+    static let privacy = "https://github.com/VidiPT89/iBottleCapSoccer/blob/main/PRIVACY.md"
 }
 
 enum Strings {

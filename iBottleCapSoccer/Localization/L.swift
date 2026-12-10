@@ -181,6 +181,7 @@ enum L: String, CaseIterable, Sendable {
     case setSound
     case setVolume
     case setHaptics
+    case setPrivacy
     case setAimLine
     case setSensitivity
     case sensLow
@@ -452,6 +453,7 @@ enum L: String, CaseIterable, Sendable {
         case .setSound: return ("Som", "Sound")
         case .setVolume: return ("Volume", "Volume")
         case .setHaptics: return ("Háptica", "Haptics")
+        case .setPrivacy: return ("Política de privacidade", "Privacy policy")
         case .setAimLine: return ("Linha de mira", "Aim line")
         case .setSensitivity: return ("Sensibilidade do puxão", "Pull sensitivity")
         case .sensLow: return ("Baixa", "Low")

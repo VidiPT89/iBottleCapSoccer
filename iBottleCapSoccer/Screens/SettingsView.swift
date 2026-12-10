@@ -121,6 +121,13 @@ struct SettingsView: View {
                         }
                         .accessibilityHint(app.t(.a11yOpenLink))
                     }
+                    if let privacy = URL(string: Credits.privacy) {
+                        Link(destination: privacy) {
+                            Label(app.t(.setPrivacy), systemImage: "hand.raised.fill")
+                        }
+                        .accessibilityHint(app.t(.a11yOpenLink))
+                        .accessibilityIdentifier("privacyLink")
+                    }
                 }
                 .padding(.vertical, 6)
             }
