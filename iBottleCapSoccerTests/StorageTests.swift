@@ -21,6 +21,20 @@ final class StorageTests: XCTestCase {
         XCTAssertTrue(Catalog.caps.contains { $0.isGolden && $0.condition == .cupsWon(1) })
     }
 
+    func testOneFlickEachIsTheDefaultEvenForOlderSaves() throws {
+        XCTAssertFalse(SaveData().preferences.threeTouches)
+        XCTAssertEqual(SaveData().surface, .grass)
+        // Before, three touches was on by default and stored under its old key.
+        let old = Data(#"{"version":2,"preferences":{"threeTouches":true,"level":"star"}}"#.utf8)
+        let save = SaveStore.decode(old)
+        XCTAssertFalse(save.preferences.threeTouches)
+        XCTAssertEqual(save.preferences.level, .star)
+        var on = SaveData()
+        on.preferences.threeTouches = true
+        let back = SaveStore.decode(try JSONEncoder().encode(on))
+        XCTAssertTrue(back.preferences.threeTouches)
+    }
+
     func testFreshSaveHasOnlyStarterCaps() {
         let save = SaveData(language: .en)
         XCTAssertEqual(save.unlockedCaps, Catalog.starterCapIDs)

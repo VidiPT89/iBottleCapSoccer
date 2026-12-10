@@ -160,7 +160,14 @@ struct MatchPreferences: Codable, Equatable, Sendable {
     var level: RivalLevel = .starter
     var player2Team = "roosters"
     var player2Formation: Formation = .f122
-    var threeTouches = true
+    /// Off by default: one flick each, as the game is usually played. Stored under a new key, so
+    /// older saves that had it on by default start with the usual rule.
+    var threeTouches = false
+
+    enum CodingKeys: String, CodingKey {
+        case formation, format, level, player2Team, player2Formation
+        case threeTouches = "threeTouchRule"
+    }
 
     init() {}
 
@@ -184,7 +191,7 @@ struct SaveData: Codable, Equatable, Sendable {
     var unlockedCaps: Set<String> = Catalog.starterCapIDs
     var teamID = Catalog.defaultTeamID
     var capID = Catalog.defaultCapID
-    var surface: Surface = .schoolyard
+    var surface: Surface = .grass
     var preferences = MatchPreferences()
     var records = Records()
     var daily = DailyState()

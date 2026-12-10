@@ -179,7 +179,7 @@ final class iBottleCapSoccerUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["flicksLeft"].waitForExistence(timeout: 5))
     }
 
-    func testThreeTouchesCanBeSwitchedOffBeforeAMatch() {
+    func testOneFlickEachUnlessThreeTouchesIsSwitchedOn() {
         let app = launch()
         skipIntro(app)
         card(app, "modes").tap()
@@ -187,6 +187,9 @@ final class iBottleCapSoccerUITests: XCTestCase {
         app.buttons["rulesStart"].tap()
         let toggle = app.switches["threeTouchesToggle"]
         XCTAssertTrue(toggle.waitForExistence(timeout: 3))
+        // One flick each is the usual rule; three touches is an option.
+        XCTAssertEqual(toggle.value as? String, "0")
+        toggle.switches.firstMatch.tap()
         XCTAssertEqual(toggle.value as? String, "1")
         app.buttons["setupStart"].tap()
         XCTAssertTrue(app.descendants(matching: .any)["touches"].waitForExistence(timeout: 5))
@@ -222,7 +225,9 @@ final class iBottleCapSoccerUITests: XCTestCase {
         sleep(1)
         // Kick off: the cap behind the ball, pulled back and slightly to the side.
         let kicker = pitchPoint(app, 0, -5.5)
-        kicker.press(forDuration: 0.2, thenDragTo: kicker.withOffset(CGVector(dx: 22, dy: 110)))
+        // Held for a moment before letting go, so the aim guide can be seen.
+        kicker.press(forDuration: 0.2, thenDragTo: kicker.withOffset(CGVector(dx: 22, dy: 110)),
+                     withVelocity: .default, thenHoldForDuration: 2.5)
         usleep(450_000)
         try save(app, "match", dir)
     }
